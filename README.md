@@ -23,6 +23,7 @@
 
 ## 🔗 لینک‌ها
 - 🤖 ربات هاستینگ: [HASIB HOSTING BOT](https://t.me/Vsjwkhei_bot)
+- 💬 ربات واتساب: [Hasib Developer Bot](https://t.me/hasibdeveloper_bot)
 - 👨‍💻 تلگرام من: [@hasibdev786](https://t.me/hasibdev786)
 - 📸 انستاگرام: [@hasib_developer786](https://www.instagram.com/hasib_developer786)
 - 🎵 تیک‌تاک: [@hasibdev](https://www.tiktok.com/@hasibdev)
