@@ -33,9 +33,8 @@
 ## 📊 آمار گیت‌هاب
 <p align="center">
 <img src="https://github-readme-stats.vercel.app/api?username=hasibdev786&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hasibdev786&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
-<p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=hasibdev786&theme=tokyonight&hide_border=true" alt="GitHub Streak" /></p>
+<p align="center"><img src="https://streak-stats.demolab.com/?user=hasibdev786&theme=tokyonight&hide_border=true" alt="GitHub Streak" /></p>
 <p align="center"><img src="https://komarev.com/ghpvc/?username=hasibdev786&color=00C853&style=flat-square&label=Profile+Views" alt="Profile Views" /></p>
 
 ⭐ اگر کارم را پسندیدی، فالو کن برادر!
