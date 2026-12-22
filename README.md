@@ -38,7 +38,7 @@ Hello! I'm Hasib, a bot and app developer from Afghanistan. I build Telegram and
 - 🤖 Hosting Bot | ربات هاستینگ: [HASIB HOSTING BOT](https://t.me/Vsjwkhei_bot)
 - 💬 WhatsApp Bot | ربات واتساب: [Hasib Developer Bot](https://t.me/hasibdeveloper_bot)
 - 👨‍💻 Telegram | تلگرام: [@hasibdev786](https://t.me/hasibdev786)
-- 📸 Instagram | اینستاگرام: [@hasibdev786](https://www.instagram.com/hasibdev786)
+- 📸 Instagram | اینستاگرام: [@hasib_developer786](https://www.instagram.com/hasib_developer786)
 - 🎵 TikTok | تیکتاک: [@hasibdev](https://www.tiktok.com/@hasibdev)
 - 📢 WhatsApp Channel | کانال واتساب: [Follow | دنبال کنید](https://whatsapp.com/channel/0029VbDixB8IN9ihKFMMMR0i)
 
